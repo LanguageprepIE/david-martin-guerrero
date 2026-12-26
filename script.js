@@ -22,7 +22,7 @@ const translations = {
     "credentialPossibilities": "sesiones TeachMeet como ponente",
     "workLabel": "PROYECTOS SELECCIONADOS",
     "workHeading": "Dentro <em>del aula.</em>",
-    "workIntro": "Seis preguntas de clase. Abre cada proyecto para ver cómo lo diseñé y probar el recurso.",
+    "workIntro": "Seis experiencias de aula. Abre cada proyecto para descubrir cómo lo diseñé y probar el recurso.",
     "leadershipEyebrow": "COLABORACIÓN EN EL CENTRO",
     "leadershipHeading": "Aprender <em>entre docentes.</em>",
     "leadershipIntro": "En Ardgillan combino la formación entre iguales con el diseño de recursos para el día a día del centro.",
@@ -88,13 +88,13 @@ const translations = {
     "oral4": "Para la preparación individual combino preguntas, modelos de respuesta y audios pausados en tableros privados. La meta es que cada estudiante pueda apartar el modelo y seguir hablando.",
     "oral5": "Selección de idiomas y modalidades de práctica",
     "oral6": "Probar LCOrals",
-    "tapitas0": "Diseño curricular · En desarrollo",
-    "tapitas1": "¿Qué necesita saber un alumno para preparar su mochila en español?",
-    "tapitas2": "Una lista de objetos se memoriza. Elegir qué llevar el lunes exige entender el horario, reconocer las asignaturas y pedir lo que falta.",
-    "tapitas3": "Diseñé «El aula» para que el alumnado de primer curso ayude a una estudiante de intercambio en su primera mañana. Las ilustraciones y el audio presentan los objetos. Después, cada estudiante prepara su mochila y explica sus decisiones.",
-    "tapitas4": "La unidad enlaza cinco momentos de aprendizaje. Se puede explorar una palabra, practicarla, usarla en una conversación y recuperarla después en un juego. Los apoyos en inglés se pueden retirar progresivamente.",
-    "tapitas5": "Unidad 2 · El aula · Las cinco etapas de la tarea",
-    "tapitas6": "Explorar la unidad",
+    "tapitas0": "Plataforma curricular · En desarrollo",
+    "tapitas1": "Un itinerario digital para aprender español en secundaria",
+    "tapitas2": "Unas Tapitas de Español 2.0 es una plataforma de aprendizaje de español como lengua extranjera que estoy desarrollando para la secundaria irlandesa. Organiza los contenidos en cursos y unidades temáticas, con explicaciones, ilustraciones, audios, recursos culturales y actividades interactivas.",
+    "tapitas3": "Cada unidad sigue una secuencia común: Learn, Explore, Practise, Communicate y Play. El alumnado aprende contenidos nuevos, los explora, los practica y los utiliza en situaciones comunicativas. Los apoyos en inglés se pueden retirar progresivamente.",
+    "tapitas4": "«El aula», la Unidad 2 de primer curso que se muestra aquí, es solo un ejemplo. El alumnado ayuda a una estudiante de intercambio a preparar su primera mañana de clase: interpreta el horario, selecciona objetos para su mochila y explica sus decisiones en español.",
+    "tapitas5": "Ejemplo de unidad · 1st Year, Unidad 2 «El aula»",
+    "tapitas6": "Explorar la Unidad 2",
     "radio0": "Comprensión oral · Disponible",
     "radio1": "¿Qué cambia cuando el alumno decide qué volver a escuchar?",
     "radio2": "Para preparar la comprensión oral del Leaving Certificate diseñé una radio con seis canales. Cada oyente decide por dónde empezar y qué fragmento necesita repetir.",
@@ -118,7 +118,16 @@ const translations = {
     "beyond6": "Explorar el portal",
     "close": "Cerrar ×",
     "proposal": "PROPUESTA INTERNA · DICIEMBRE 2026",
-    "ict": "Se atasca la impresora justo antes de clase. ¿A quién recurro? Para que mis compañeros encuentren la respuesta en pocos segundos, diseñé una versión digital del directorio de ayuda de Ardgillan. Permite buscar por incidencia, categoría o aula y adaptar una plantilla de correo. El prototipo es de acceso restringido."
+    "ict": "Se atasca la impresora justo antes de clase. ¿A quién recurro? Para que mis compañeros encuentren la respuesta en pocos segundos, diseñé una versión digital del directorio de ayuda de Ardgillan. Permite buscar por incidencia, categoría o aula y adaptar una plantilla de correo. El prototipo es de acceso restringido.",
+    "tapitasHome": "Visitar la plataforma completa",
+    "tapitasHomeCaption": "Portal de Unas Tapitas · Cursos y biblioteca de recursos",
+    "oralVideo": "Descubre LCOrals · Vídeo de presentación · 52 s",
+    "oralAudio": "Narración y subtítulos en inglés. Pulsa el icono de sonido para escuchar.",
+    "openFallback": "Si el enlace no se abre, copia la dirección y pégala en tu navegador.",
+    "copyLink": "Copiar enlace",
+    "copied": "Enlace copiado",
+    "copyManual": "Selecciona y copia la dirección.",
+    "linkOptions": "Direcciones para copiar"
   },
   "en": {
     "skip": "Skip to content",
@@ -143,7 +152,7 @@ const translations = {
     "credentialPossibilities": "TeachMeet presentations",
     "workLabel": "SELECTED PROJECTS",
     "workHeading": "Inside <em>the classroom.</em>",
-    "workIntro": "Six classroom questions. Open each project to see how I approached it and try the resource.",
+    "workIntro": "Six classroom experiences. Open each project to discover how I designed it and try the resource.",
     "leadershipEyebrow": "WORKING WITH COLLEAGUES",
     "leadershipHeading": "Learning <em>from colleagues.</em>",
     "leadershipIntro": "At Ardgillan I combine peer learning with practical support for the everyday work of the school.",
@@ -209,13 +218,13 @@ const translations = {
     "oral4": "For individual practice, I pair prompts and model answers with slower audio on private boards. The aim is for each learner to put the model aside and keep speaking.",
     "oral5": "Language selection and practice modes",
     "oral6": "Try LCOrals",
-    "tapitas0": "Curriculum design · In development",
-    "tapitas1": "What Spanish do you need to pack a schoolbag?",
-    "tapitas2": "A list of objects can be learnt by heart. Packing for Monday means reading a timetable, recognising subjects and asking for what is missing.",
-    "tapitas3": "I designed El aula around helping an exchange student on her first morning. Pictures and audio introduce classroom objects. First years then pack their own bags and explain their choices.",
-    "tapitas4": "The unit links five stages of learning. Students can explore a word, practise it, use it in conversation and recall it later in a game. English support can be phased out as confidence grows.",
-    "tapitas5": "Unit 2 · El aula · Five stages of the task",
-    "tapitas6": "Explore the unit",
+    "tapitas0": "Curriculum platform · In development",
+    "tapitas1": "A digital learning pathway for secondary-school Spanish",
+    "tapitas2": "Unas Tapitas de Español 2.0 is a Spanish-as-a-foreign-language platform I am developing for Irish secondary schools. Courses and thematic units bring together explanations, illustrations, audio, cultural resources and interactive activities.",
+    "tapitas3": "Each unit follows a common sequence: Learn, Explore, Practise, Communicate and Play. Learners encounter new language, explore it, practise it and use it in communicative situations. English-language support can be phased out as confidence grows.",
+    "tapitas4": "El aula, the second first-year unit shown here, is one example. Learners help an exchange student prepare for her first morning at school: they read a timetable, choose what to pack and explain their choices in Spanish.",
+    "tapitas5": "Sample unit · 1st Year, Unit 2, El aula",
+    "tapitas6": "Explore Unit 2",
     "radio0": "Listening · Live",
     "radio1": "What changes when students choose what to replay?",
     "radio2": "I designed a six-channel radio for Leaving Certificate listening practice. Each listener chooses where to start and which extract to replay.",
@@ -239,7 +248,16 @@ const translations = {
     "beyond6": "Explore the club site",
     "close": "Close ×",
     "proposal": "INTERNAL PROPOSAL · DECEMBER 2026",
-    "ict": "The printer jams just before class. Who can help? I designed a searchable version of Ardgillan’s ICT directory so colleagues can find the right contact quickly. Staff can look up an issue, category or room and adapt a short email template. The prototype is private."
+    "ict": "The printer jams just before class. Who can help? I designed a searchable version of Ardgillan’s ICT directory so colleagues can find the right contact quickly. Staff can look up an issue, category or room and adapt a short email template. The prototype is private.",
+    "tapitasHome": "Visit the full platform",
+    "tapitasHomeCaption": "Unas Tapitas portal · Courses and resource library",
+    "oralVideo": "Discover LCOrals · Introduction video · 52 sec",
+    "oralAudio": "English narration and subtitles. Use the speaker control to listen.",
+    "openFallback": "If the link does not open, copy the address into your browser.",
+    "copyLink": "Copy link",
+    "copied": "Link copied",
+    "copyManual": "Select and copy the address.",
+    "linkOptions": "Addresses to copy"
   }
 };
 function setLanguage(lang) {
@@ -262,7 +280,8 @@ function setLanguage(lang) {
   document.querySelector('form').ariaLabel = en ? 'Contact form' : 'Formulario de contacto';
   document.querySelector('.credentials').ariaLabel = en ? 'Experience' : 'Experiencia';
   document.querySelector('.mobility-detail').ariaLabel = en ? 'International experience' : 'Experiencia internacional';
-  document.querySelector('video').ariaLabel = en ? 'Sample round' : 'Ronda de ejemplo';
+  document.querySelector('#juego video').ariaLabel = en ? 'Sample round' : 'Ronda de ejemplo';
+  document.querySelector('#oral-video').ariaLabel = dictionary.oralVideo;
   document.querySelector('meta[name=description]').content = dictionary.heroDescription;
   document.querySelectorAll('.zoom').forEach(button => {
     button.ariaLabel = dictionary.expand + ' · ' + button.nextElementSibling.textContent;
@@ -328,10 +347,29 @@ document.querySelectorAll('.zoom').forEach(button => {
 viewer.addEventListener('click', event => {
   if (event.target !== viewer.querySelector('img')) viewer.close();
 });
-const film = document.querySelector('video');
-film.closest('details').addEventListener('toggle', e => {
-  if (!e.currentTarget.open) film.pause();
+document.querySelectorAll('video').forEach(film => {
+  film.defaultMuted = true;
+  film.muted = true;
+  film.closest('details').addEventListener('toggle', e => {
+    if (!e.currentTarget.open) { film.pause(); film.muted = true; }
+  });
+  film.addEventListener('play', () => document.querySelectorAll('video').forEach(other => { if (other !== film) other.pause(); }));
 });
+document.querySelectorAll('.copy-url').forEach(button => button.addEventListener('click', async () => {
+  const input = button.previousElementSibling;
+  const status = button.closest('.address-options').querySelector('.copy-status');
+  const dictionary = translations[document.documentElement.lang] || translations.es;
+  input.focus();
+  input.select();
+  input.setSelectionRange(0, input.value.length);
+  try {
+    if (navigator.clipboard?.writeText) await navigator.clipboard.writeText(input.value);
+    else if (!document.execCommand('copy')) throw new Error('Copy unavailable');
+    status.textContent = dictionary.copied;
+  } catch (_) {
+    status.textContent = dictionary.copyManual;
+  }
+}));
 function revealStory() {
   const target = document.getElementById(location.hash.slice(1));
   if (target?.matches('details.story')) target.open = true;
